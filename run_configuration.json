@@ -1,0 +1,16 @@
+{
+  "seed": 42,
+  "device": "cuda",
+  "train_examples": 21250,
+  "validation_examples": 3750,
+  "test_examples": 25000,
+  "custom_max_len": 300,
+  "custom_max_vocab": 30000,
+  "awd_seq_len": 72,
+  "bert_model": "bert-base-uncased",
+  "bert_max_len": 256,
+  "custom_epochs_requested": 8,
+  "awd_lm_epochs": 3,
+  "awd_classifier_epochs": 5,
+  "bert_epochs_requested": 3
+}
