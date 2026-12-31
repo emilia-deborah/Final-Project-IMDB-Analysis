@@ -54,7 +54,7 @@ Rows are actual labels and columns are predicted labels. Class order is Negative
 
 ## Repository contents
 
-Recommended structure for this repository:
+Recommended structure for navigating this repository:
 
 ```text
 IMDb-Sentiment-Analysis/
@@ -76,8 +76,6 @@ IMDb-Sentiment-Analysis/
 └── config/
     └── run_configuration.json
 ```
-
-Only include files that were actually generated. The names above are a suggested organization; adjust them to match the files produced by your Colab notebook.
 
 ## How to run
 
